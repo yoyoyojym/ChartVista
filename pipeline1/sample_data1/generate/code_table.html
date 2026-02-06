@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Genres Popularity Data</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f5f5f5;
+            margin: 0;
+        }
+        .table-container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            min-width: 300px;
+        }
+        caption {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            font-weight: bold;
+            color: #333;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+        .legend-color {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            margin-right: 8px;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="table-container">
+        <table>
+            <caption>Music Genres Popularity</caption>
+            <thead>
+                <tr>
+                    <th>Genre</th>
+                    <th>Popularity (%)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="legend-color" style="background-color: #ff1493;"></span>Classical</td>
+                    <td>30.0%</td>
+                </tr>
+                <tr>
+                    <td><span class="legend-color" style="background-color: #deb887;"></span>Jazz</td>
+                    <td>26.7%</td>
+                </tr>
+                <tr>
+                    <td><span class="legend-color" style="background-color: #1e90ff;"></span>Pop</td>
+                    <td>20.0%</td>
+                </tr>
+                <tr>
+                    <td><span class="legend-color" style="background-color: #00ffff;"></span>Rock</td>
+                    <td>23.3%</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

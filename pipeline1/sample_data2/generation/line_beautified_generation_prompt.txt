@@ -1,0 +1,1 @@
+X-axis: Applications (categories: FCU, BCU). Y-axis: Power Efficiency (Tops/sec/W) (range 0-130). Data Series 1 (Set 1): FCU=0, BCU=0. Data Series 2 (Set 2): FCU=10, BCU=10. Data Series 3 (Set 3): FCU=100, BCU=120. Legend: Set 1, Set 2, Set 3. Data labels present above each point: [0, 10, 100] for FCU and [0, 10, 120] for BCU.

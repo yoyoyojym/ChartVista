@@ -1,0 +1,1 @@
+Title: 'Applications'. Y-axis Label: 'Power Efficiency (Tops/sec/W)'. Y-axis scale: 0 to 120. X-axis Categories: 'FCU', 'BCU'. Data: FCU [Set 1: 0, Set 2: 10, Set 3: 100], BCU [Set 1: 0, Set 2: 10, Set 3: 120]. Legend: Set 1, Set 2, Set 3.

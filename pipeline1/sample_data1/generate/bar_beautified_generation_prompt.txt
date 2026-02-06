@@ -1,0 +1,1 @@
+Title: 'Music Genres Popularity'. Y-axis Label: 'Percentage (%)'. Y-axis scale: 0, 5, 10, 15, 20, 25, 30, 35. X-axis Label: 'Music Genres'. Categories: Classical, Jazz, Rock, Pop. Data Values: Classical (30.0%), Jazz (26.7%), Rock (23.3%), Pop (20.0%).

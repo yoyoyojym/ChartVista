@@ -1,0 +1,408 @@
+
+============================================================
+[2026-02-06 11:34:56] Pipeline1 Started
+============================================================
+[2026-02-06 11:34:57] Input image: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/start.png
+[2026-02-06 11:34:57] Output directory: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation
+[2026-02-06 11:34:58] Steps to run: all
+[2026-02-06 11:34:58] Parsed steps: 1a 1b 1c 1d 2a 2b 2c 2d 3a 3b 3c 3d 4a 4b 4c 4d 5a 5b 5c 5d
+
+============================================================
+[2026-02-06 11:34:58] Running Step 1a: Generate HTML Table Code
+============================================================
+[2026-02-06 11:34:59] [STEP] ============================================================
+[2026-02-06 11:34:59] [STEP] Step 1a: Generate HTML Table Code
+[2026-02-06 11:34:59] [STEP] ============================================================
+[2026-02-06 11:34:59] [INFO] File exists: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/start.png
+[2026-02-06 11:34:59] [INFO] Input image: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/start.png
+[2026-02-06 11:34:59] [INFO] Output code: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_table.html
+[2026-02-06 11:34:59] [INFO] Gemini API call - Attempt 1/5
+[2026-02-06 11:35:45] [INFO] API response saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/api_response_step1a_code_table_attempt1_20260206_113545.json
+[2026-02-06 11:35:45] [SUCCESS] Gemini API call - Succeeded on attempt 1
+[2026-02-06 11:35:45] [INFO] Feasibility: YES
+[2026-02-06 11:35:45] [INFO] Feasibility result saved to: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step1a_feasibility.txt
+[2026-02-06 11:35:45] [INFO] Saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_table.html
+[2026-02-06 11:35:45] [SUCCESS] Step 1a completed! HTML code saved to: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_table.html
+[2026-02-06 11:35:45] [INFO] Feasibility file saved to: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step1a_feasibility.txt
+[2026-02-06 11:35:45] [INFO] Code preview: <!DOCTYPE html>
+<html>
+<head>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f5f5f5;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  h...
+[2026-02-06 11:35:45] Step 1a completed successfully!
+
+============================================================
+[2026-02-06 11:35:47] Running Step 1b: Generate Bar Chart Code
+============================================================
+[2026-02-06 11:35:48] [STEP] ============================================================
+[2026-02-06 11:35:48] [STEP] Step 1b: Generate Bar Chart Code
+[2026-02-06 11:35:48] [STEP] ============================================================
+[2026-02-06 11:35:48] [INFO] File exists: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/start.png
+[2026-02-06 11:35:48] [INFO] Input image: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/start.png
+[2026-02-06 11:35:48] [INFO] Output code: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_bar.py
+[2026-02-06 11:35:48] [INFO] Gemini API call - Attempt 1/5
+[2026-02-06 11:36:03] [INFO] API response saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/api_response_step1b_code_bar_attempt1_20260206_113603.json
+[2026-02-06 11:36:03] [SUCCESS] Gemini API call - Succeeded on attempt 1
+[2026-02-06 11:36:03] [INFO] Feasibility: YES
+[2026-02-06 11:36:03] [INFO] Feasibility result saved to: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step1b_feasibility.txt
+[2026-02-06 11:36:03] [INFO] Saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_bar.py
+[2026-02-06 11:36:03] [SUCCESS] Step 1b completed! Bar chart code saved to: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_bar.py
+[2026-02-06 11:36:03] [INFO] Feasibility file saved to: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step1b_feasibility.txt
+[2026-02-06 11:36:03] [INFO] Code preview: import matplotlib.pyplot as plt
+import numpy as np
+
+# Data extraction
+# Left Chart: Box plot data (Approximating median values for bar chart representation)
+# Categories: Speech Recognition, Eye-Track...
+[2026-02-06 11:36:03] Step 1b completed successfully!
+
+============================================================
+[2026-02-06 11:36:04] Running Step 1c: Generate Pie Chart Code
+============================================================
+[2026-02-06 11:36:05] [STEP] ============================================================
+[2026-02-06 11:36:05] [STEP] Step 1c: Generate Pie Chart Code
+[2026-02-06 11:36:05] [STEP] ============================================================
+[2026-02-06 11:36:05] [INFO] File exists: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/start.png
+[2026-02-06 11:36:05] [INFO] Input image: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/start.png
+[2026-02-06 11:36:05] [INFO] Output code: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_pie.py
+[2026-02-06 11:36:07] [INFO] Gemini API call - Attempt 1/5
+[2026-02-06 11:36:11] [INFO] API response saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/api_response_step1c_code_pie_attempt1_20260206_113611.json
+[2026-02-06 11:36:11] [SUCCESS] Gemini API call - Succeeded on attempt 1
+[2026-02-06 11:36:11] [INFO] Feasibility: NO
+[2026-02-06 11:36:11] [INFO] Feasibility result saved to: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step1c_feasibility.txt
+[2026-02-06 11:36:11] [WARN] Feasibility check failed for pie chart conversion: NO
+[2026-02-06 11:36:11] [WARN] This chart cannot be properly converted to a pie chart.
+[2026-02-06 11:36:11] [WARN] Step 1c failed! Chart not suitable for pie chart conversion.
+[2026-02-06 11:36:12] Step 1c failed with exit code 1
+[2026-02-06 11:36:12] WARNING: Step 1c failed, continuing with next step...
+
+============================================================
+[2026-02-06 11:36:13] Running Step 1d: Generate Line Chart Code
+============================================================
+[2026-02-06 11:36:13] [STEP] ============================================================
+[2026-02-06 11:36:13] [STEP] Step 1d: Generate Line Chart Code
+[2026-02-06 11:36:13] [STEP] ============================================================
+[2026-02-06 11:36:13] [INFO] File exists: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/start.png
+[2026-02-06 11:36:13] [INFO] Input image: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/start.png
+[2026-02-06 11:36:13] [INFO] Output code: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_line.py
+[2026-02-06 11:36:13] [INFO] Gemini API call - Attempt 1/5
+[2026-02-06 11:36:24] [INFO] API response saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/api_response_step1d_code_line_attempt1_20260206_113624.json
+[2026-02-06 11:36:24] [SUCCESS] Gemini API call - Succeeded on attempt 1
+[2026-02-06 11:36:24] [INFO] Feasibility: NO
+[2026-02-06 11:36:24] [INFO] Feasibility result saved to: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step1d_feasibility.txt
+[2026-02-06 11:36:24] [WARN] Feasibility check failed for line chart conversion: NO
+[2026-02-06 11:36:24] [WARN] This chart cannot be properly converted to a line chart.
+[2026-02-06 11:36:24] [WARN] Step 1d failed! Chart not suitable for line chart conversion.
+[2026-02-06 11:36:24] Step 1d failed with exit code 1
+[2026-02-06 11:36:24] WARNING: Step 1d failed, continuing with next step...
+
+============================================================
+[2026-02-06 11:36:25] Running Step 2a: Execute Table Code
+============================================================
+[2026-02-06 11:36:26] [STEP] ============================================================
+[2026-02-06 11:36:26] [STEP] Step 2a: Execute Table Code
+[2026-02-06 11:36:26] [STEP] ============================================================
+[2026-02-06 11:36:26] [INFO] HTML file: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_table.html
+[2026-02-06 11:36:26] [INFO] Output image: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step2a_code_table.png
+[2026-02-06 11:36:26] [INFO] File exists: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_table.html
+[2026-02-06 11:36:26] [INFO] Rendering HTML to image: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_table.html
+[2026-02-06 11:36:32] [SUCCESS] Generated image using playwright: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step2a_code_table.png
+[2026-02-06 11:36:32] [SUCCESS] Step 5c completed! Table image saved to: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step2a_code_table.png
+[2026-02-06 11:36:32] Step 2a completed successfully!
+
+============================================================
+[2026-02-06 11:36:33] Running Step 2b: Execute Bar Chart Code
+============================================================
+[2026-02-06 11:36:33] [STEP] ============================================================
+[2026-02-06 11:36:33] [STEP] Step 2b: Execute Bar Chart Code
+[2026-02-06 11:36:33] [STEP] ============================================================
+[2026-02-06 11:36:33] [INFO] Code file: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_bar.py
+[2026-02-06 11:36:33] [INFO] Output image: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step2b_code_bar.png
+[2026-02-06 11:36:33] [INFO] File exists: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_bar.py
+[2026-02-06 11:36:33] [INFO] Executing Python code: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_bar.py
+[2026-02-06 11:36:34] [SUCCESS] Generated image: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step2b_code_bar.png
+[2026-02-06 11:36:34] [SUCCESS] Step 5a completed! Bar chart saved to: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step2b_code_bar.png
+[2026-02-06 11:36:35] Step 2b completed successfully!
+
+============================================================
+[2026-02-06 11:36:35] Running Step 2c: Execute Pie Chart Code
+============================================================
+[2026-02-06 11:36:36] [STEP] ============================================================
+[2026-02-06 11:36:36] [STEP] Step 2c: Execute Pie Chart Code
+[2026-02-06 11:36:36] [STEP] ============================================================
+[2026-02-06 11:36:36] [INFO] Code file: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_pie.py
+[2026-02-06 11:36:36] [INFO] Output image: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step2c_code_pie.png
+[2026-02-06 11:36:36] [ERROR] File not found: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_pie.py
+[2026-02-06 11:36:36] [ERROR] Pie chart code not found
+[2026-02-06 11:36:37] Step 2c failed with exit code 1
+[2026-02-06 11:36:37] WARNING: Step 2c failed, continuing with next step...
+
+============================================================
+[2026-02-06 11:36:38] Running Step 2d: Execute Line Chart Code
+============================================================
+[2026-02-06 11:36:38] [STEP] ============================================================
+[2026-02-06 11:36:38] [STEP] Step 2d: Execute Line Chart Code
+[2026-02-06 11:36:38] [STEP] ============================================================
+[2026-02-06 11:36:38] [ERROR] File not found: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/code_line.py
+[2026-02-06 11:36:38] Step 2d failed with exit code 1
+[2026-02-06 11:36:39] WARNING: Step 2d failed, continuing with next step...
+
+============================================================
+[2026-02-06 11:36:40] Running Step 3a: Beautify Table
+============================================================
+[2026-02-06 11:36:41] [STEP] ============================================================
+[2026-02-06 11:36:41] [STEP] Step 3a: Beautify Table
+[2026-02-06 11:36:41] [STEP] ============================================================
+[2026-02-06 11:36:41] [INFO] ========================================
+[2026-02-06 11:36:41] [INFO] 3.1 Beautifying Table...
+[2026-02-06 11:36:41] [INFO] Input: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step2a_code_table.png
+[2026-02-06 11:36:41] [INFO] Output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3a_beautified_table.png
+[2026-02-06 11:36:41] [INFO] Nano API call - Attempt 1/5
+[2026-02-06 11:37:23] [INFO] API response saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/api_response_step3a_beautify_table_attempt1_20260206_113723.json
+[2026-02-06 11:37:23] [SUCCESS] Nano API call - Succeeded on attempt 1
+[2026-02-06 11:37:23] [INFO] ========================================
+[2026-02-06 11:37:23] [SUCCESS] Beautified Table: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3a_beautified_table.png
+[2026-02-06 11:37:23] [SUCCESS] Step 3a completed! Table image beautified.
+[2026-02-06 11:37:23] Step 3a completed successfully!
+
+============================================================
+[2026-02-06 11:37:23] Running Step 3b: Beautify Bar Chart
+============================================================
+[2026-02-06 11:37:24] [STEP] ============================================================
+[2026-02-06 11:37:24] [STEP] Step 3b: Beautify Bar Chart
+[2026-02-06 11:37:24] [STEP] ============================================================
+[2026-02-06 11:37:24] [INFO] ========================================
+[2026-02-06 11:37:24] [INFO] 3.1 Beautifying Bar Chart...
+[2026-02-06 11:37:24] [INFO] Input: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step2b_code_bar.png
+[2026-02-06 11:37:24] [INFO] Output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3b_beautified_bar.png
+[2026-02-06 11:37:24] [INFO] Nano API call - Attempt 1/5
+[2026-02-06 11:38:06] [INFO] API response saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/api_response_step3b_beautify_bar_attempt1_20260206_113806.json
+[2026-02-06 11:38:06] [SUCCESS] Nano API call - Succeeded on attempt 1
+[2026-02-06 11:38:06] [INFO] ========================================
+[2026-02-06 11:38:06] [SUCCESS] Beautified Bar Chart: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3b_beautified_bar.png
+[2026-02-06 11:38:06] [SUCCESS] Step 3b completed! Bar Chart image beautified.
+[2026-02-06 11:38:06] Step 3b completed successfully!
+
+============================================================
+[2026-02-06 11:38:06] Running Step 3c: Beautify Pie Chart
+============================================================
+[2026-02-06 11:38:07] [STEP] ============================================================
+[2026-02-06 11:38:07] [STEP] Step 3c: Beautify Pie Chart
+[2026-02-06 11:38:07] [STEP] ============================================================
+[2026-02-06 11:38:07] [INFO] ========================================
+[2026-02-06 11:38:07] [INFO] 3.1 Beautifying Pie Chart...
+[2026-02-06 11:38:07] [INFO] Input: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step2c_code_pie.png
+[2026-02-06 11:38:07] [INFO] Output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3c_beautified_pie.png
+[2026-02-06 11:38:07] [ERROR] Input image not found: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step2c_code_pie.png
+[2026-02-06 11:38:07] [ERROR] Step 3c failed! Input file not found.
+[2026-02-06 11:38:08] Step 3c failed with exit code 1
+[2026-02-06 11:38:08] WARNING: Step 3c failed, continuing with next step...
+
+============================================================
+[2026-02-06 11:38:09] Running Step 3d: Beautify Line Chart
+============================================================
+[2026-02-06 11:38:09] [STEP] ============================================================
+[2026-02-06 11:38:09] [STEP] Step 3d: Beautify Line Chart
+[2026-02-06 11:38:09] [STEP] ============================================================
+[2026-02-06 11:38:09] [INFO] ========================================
+[2026-02-06 11:38:09] [INFO] 3.1 Beautifying Line Chart...
+[2026-02-06 11:38:09] [INFO] Input: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step2d_code_line.png
+[2026-02-06 11:38:09] [INFO] Output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3d_beautified_line.png
+[2026-02-06 11:38:09] [ERROR] Input image not found: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step2d_code_line.png
+[2026-02-06 11:38:09] [ERROR] Step 3d failed! Input file not found.
+[2026-02-06 11:38:09] Step 3d failed with exit code 1
+[2026-02-06 11:38:10] WARNING: Step 3d failed, continuing with next step...
+
+============================================================
+[2026-02-06 11:38:10] Running Step 4a: Analyze Table and Generate Enhancement Suggestions JSON
+============================================================
+[2026-02-06 11:38:11] [STEP] ============================================================
+[2026-02-06 11:38:11] [STEP] Step 4a: Analyze Table and Suggest Enhancements
+[2026-02-06 11:38:11] [STEP] ============================================================
+[2026-02-06 11:38:11] [INFO] ==================================================
+[2026-02-06 11:38:11] [INFO] 4.1 Analyzing Table...
+[2026-02-06 11:38:11] [INFO] Input: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3a_beautified_table.png
+[2026-02-06 11:38:11] [INFO] Enhancement prompt output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/table_beautified_enhancement_prompt.txt
+[2026-02-06 11:38:11] [INFO] Short prompt output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/table_beautified_enhancement_short_prompt.txt
+[2026-02-06 11:38:11] [INFO] Generation prompt output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/table_beautified_generation_prompt.txt
+[2026-02-06 11:38:11] [INFO] Gemini API call - Attempt 1/5
+[2026-02-06 11:38:18] [INFO] API response saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/api_response_step4a_analyze_table_attempt1_20260206_113818.json
+[2026-02-06 11:38:18] [WARN] Gemini API call - Failed: HTTP 错误: 429, 响应: [{
+  "error": {
+    "code": 429,
+    "message": "Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+]
+[2026-02-06 11:38:18] [INFO] Retrying in 5 seconds...
+[2026-02-06 11:38:23] [INFO] Gemini API call - Attempt 2/5
+[2026-02-06 11:38:30] [INFO] API response saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/api_response_step4a_analyze_table_attempt2_20260206_113830.json
+[2026-02-06 11:38:30] [WARN] Gemini API call - Failed: HTTP 错误: 429, 响应: [{
+  "error": {
+    "code": 429,
+    "message": "Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+]
+[2026-02-06 11:38:30] [INFO] Retrying in 5 seconds...
+[2026-02-06 11:38:35] [INFO] Gemini API call - Attempt 3/5
+[2026-02-06 11:38:56] [INFO] API response saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/api_response_step4a_analyze_table_attempt3_20260206_113856.json
+[2026-02-06 11:38:56] [SUCCESS] Gemini API call - Succeeded on attempt 3
+[2026-02-06 11:38:56] [INFO] Saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/table_beautified_enhancement_prompt.txt
+[2026-02-06 11:38:56] [INFO] Saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/table_beautified_enhancement_short_prompt.txt
+[2026-02-06 11:38:56] [INFO] Saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/table_beautified_generation_prompt.txt
+[2026-02-06 11:38:56] [INFO] ==================================================
+[2026-02-06 11:38:56] [SUCCESS] Analyzed Table: Enhancement prompt saved
+[2026-02-06 11:38:56] [INFO] Enhancement prompt preview: Transform the current flat table design into a premium, high-tech dashboard aesthetic. 1. **Visual Style**: Adopt a 'futuristic glassmorphism' theme. ...
+[2026-02-06 11:38:56] [INFO] Short prompt: Futuristic glassmorphism dashboard style. Dark gradient background with frosted glass tables. Cyan-to-blue gradient headers. Tech font for numbers. Add micro-bar charts in value columns. Glowing accents on key rows. Thin-line icons for categories. Sleek, modern, high-contrast dark mode aesthetic.
+[2026-02-06 11:38:56] [INFO] Generation prompt: Title 1: 'Human-Machine Interaction Overview (Box Plot Data)'. Subtitle 1: 'Estimated values derived from box plot visualization'. Table 1 Columns: Category, Lower Whisker (Min), Q1 (25th Percentile), Median, Q3 (75th Percentile), Upper Whisker (Max), Outliers. Table 1 Data: Speech Recognition [30, 50, 70, 90, 100, -]; Eye-Tracking [150, 180, 200, 220, 220, '300, 500']; Gesture Control [250, 270, 300, 330, 330, 500]; Brain-Computer Interface [200, 200, 250, 280, 400, -]; Wearable Devices [150, 160, 180, 190, 190, '350, 500']. Title 2: 'User Experience Metrics (Bar Chart with Error Bars)'. Subtitle 2: 'Estimated values derived from bar chart visualization'. Table 2 Columns: Metric, Value (Mean), Error Range (Min - Max). Table 2 Data: Movement Efficiency [120, 90 - 150]; Cognitive Load [90, 70 - 110]; Satisfaction Level [180, 130 - 230]; Error Rate [240, 180 - 300].
+[2026-02-06 11:38:56] [SUCCESS] Step 4a completed! Table image analyzed.
+[2026-02-06 11:38:56] Step 4a completed successfully!
+
+============================================================
+[2026-02-06 11:38:56] Running Step 4b: Analyze Bar Chart and Generate Enhancement Suggestions JSON
+============================================================
+[2026-02-06 11:38:57] [STEP] ============================================================
+[2026-02-06 11:38:57] [STEP] Step 4b: Analyze Bar Chart and Suggest Enhancements
+[2026-02-06 11:38:57] [STEP] ============================================================
+[2026-02-06 11:38:57] [INFO] ==================================================
+[2026-02-06 11:38:57] [INFO] 4.1 Analyzing Bar Chart...
+[2026-02-06 11:38:57] [INFO] Input: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3b_beautified_bar.png
+[2026-02-06 11:38:57] [INFO] Enhancement prompt output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/bar_beautified_enhancement_prompt.txt
+[2026-02-06 11:38:57] [INFO] Short prompt output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/bar_beautified_enhancement_short_prompt.txt
+[2026-02-06 11:38:57] [INFO] Generation prompt output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/bar_beautified_generation_prompt.txt
+[2026-02-06 11:38:57] [INFO] Gemini API call - Attempt 1/5
+[2026-02-06 11:39:13] [INFO] API response saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/api_response_step4b_analyze_bar_attempt1_20260206_113913.json
+[2026-02-06 11:39:13] [SUCCESS] Gemini API call - Succeeded on attempt 1
+[2026-02-06 11:39:13] [INFO] Saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/bar_beautified_enhancement_prompt.txt
+[2026-02-06 11:39:13] [INFO] Saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/bar_beautified_enhancement_short_prompt.txt
+[2026-02-06 11:39:13] [INFO] Saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/bar_beautified_generation_prompt.txt
+[2026-02-06 11:39:13] [INFO] ==================================================
+[2026-02-06 11:39:13] [SUCCESS] Analyzed Bar Chart: Enhancement prompt saved
+[2026-02-06 11:39:13] [INFO] Enhancement prompt preview: The current visualization consists of two vertical bar charts. The top chart, 'Human-Machine Interaction Overview,' uses a light blue to teal gradient...
+[2026-02-06 11:39:13] [INFO] Short prompt: Enhance bar charts with dark mode tech theme. Use deep charcoal background, glowing cyan-to-emerald gradients for bars with glassmorphism effect. Add minimalist white icons inside bars. Style typography as bold modern sans-serif white. Make error bars bright silver. Remove heavy borders, use faint dashed gridlines. Professional, futuristic interaction design style.
+[2026-02-06 11:39:13] [INFO] Generation prompt: Chart 1 Title: 'Human-Machine Interaction Overview (Median Estimates)'. Y-axis: Values (0-300). X-axis Categories: 'Speech Recognition', 'Eye-Tracking', 'Gesture Control', 'Brain-Computer Interface', 'Wearable Devices'. Data Values: Speech Recognition [70], Eye-Tracking [200], Gesture Control [300], Brain-Computer Interface [250], Wearable Devices [180]. Chart 2 Title: 'User Experience Metrics'. Y-axis: Values (0-300). X-axis Categories: 'Movement Efficiency', 'Cognitive Load', 'Satisfaction Level', 'Error Rate'. X-axis Label: 'Metric'. Data Values with Error Bars: Movement Efficiency [120, +/-30], Cognitive Load [90, +/-20], Satisfaction Level [180, +/-50], Error Rate [240, +/-60].
+[2026-02-06 11:39:13] [SUCCESS] Step 4b completed! Bar Chart image analyzed.
+[2026-02-06 11:39:14] Step 4b completed successfully!
+
+============================================================
+[2026-02-06 11:39:14] Running Step 4c: Analyze Pie Chart and Generate Enhancement Suggestions JSON
+============================================================
+[2026-02-06 11:39:15] [STEP] ============================================================
+[2026-02-06 11:39:15] [STEP] Step 4c: Analyze Pie Chart and Suggest Enhancements
+[2026-02-06 11:39:15] [STEP] ============================================================
+[2026-02-06 11:39:15] [INFO] ==================================================
+[2026-02-06 11:39:15] [INFO] 4.1 Analyzing Pie Chart...
+[2026-02-06 11:39:15] [INFO] Input: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3c_beautified_pie.png
+[2026-02-06 11:39:15] [INFO] Enhancement prompt output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/pie_beautified_enhancement_prompt.txt
+[2026-02-06 11:39:15] [INFO] Short prompt output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/pie_beautified_enhancement_short_prompt.txt
+[2026-02-06 11:39:15] [INFO] Generation prompt output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/pie_beautified_generation_prompt.txt
+[2026-02-06 11:39:15] [ERROR] Image not found: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3c_beautified_pie.png
+[2026-02-06 11:39:15] [ERROR] Step 4c failed! Input file not found.
+[2026-02-06 11:39:15] Step 4c failed with exit code 1
+[2026-02-06 11:39:15] WARNING: Step 4c failed, continuing with next step...
+
+============================================================
+[2026-02-06 11:39:16] Running Step 4d: Analyze Line Chart and Generate Enhancement Suggestions JSON
+============================================================
+[2026-02-06 11:39:16] [STEP] ============================================================
+[2026-02-06 11:39:16] [STEP] Step 4d: Analyze Line Chart and Suggest Enhancements
+[2026-02-06 11:39:16] [STEP] ============================================================
+[2026-02-06 11:39:16] [INFO] ==================================================
+[2026-02-06 11:39:16] [INFO] 4.1 Analyzing Line Chart...
+[2026-02-06 11:39:16] [INFO] Input: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3d_beautified_line.png
+[2026-02-06 11:39:16] [INFO] Enhancement prompt output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/line_beautified_enhancement_prompt.txt
+[2026-02-06 11:39:16] [INFO] Short prompt output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/line_beautified_enhancement_short_prompt.txt
+[2026-02-06 11:39:16] [INFO] Generation prompt output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/line_beautified_generation_prompt.txt
+[2026-02-06 11:39:16] [ERROR] Image not found: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3d_beautified_line.png
+[2026-02-06 11:39:16] [ERROR] Step 4d failed! Input file not found.
+[2026-02-06 11:39:17] Step 4d failed with exit code 1
+[2026-02-06 11:39:17] WARNING: Step 4d failed, continuing with next step...
+
+============================================================
+[2026-02-06 11:39:18] Running Step 5a: Enhance Table with Patterns/Visuals
+============================================================
+[2026-02-06 11:39:18] [STEP] ============================================================
+[2026-02-06 11:39:18] [STEP] Step 5a: Enhance Table with Patterns/Visuals
+[2026-02-06 11:39:18] [STEP] ============================================================
+[2026-02-06 11:39:18] [INFO] ==================================================
+[2026-02-06 11:39:18] [INFO] 5.1 Enhancing Table with patterns/visuals...
+[2026-02-06 11:39:18] [INFO] Input: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3a_beautified_table.png
+[2026-02-06 11:39:18] [INFO] Output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step5a_enhanced_table.png
+[2026-02-06 11:39:18] [INFO] Loaded enhancement prompt from: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/table_beautified_enhancement_prompt.txt
+[2026-02-06 11:39:18] [INFO] Using enhancement prompt (length: 1509 chars)
+[2026-02-06 11:39:18] [INFO] Nano API call - Attempt 1/5
+[2026-02-06 11:40:00] [INFO] API response saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/api_response_step5a_enhance_table_attempt1_20260206_114000.json
+[2026-02-06 11:40:00] [SUCCESS] Nano API call - Succeeded on attempt 1
+[2026-02-06 11:40:00] [INFO] ==================================================
+[2026-02-06 11:40:00] [SUCCESS] Enhanced Table: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step5a_enhanced_table.png
+[2026-02-06 11:40:00] [SUCCESS] Step 5a completed! Table image enhanced.
+[2026-02-06 11:40:00] Step 5a completed successfully!
+
+============================================================
+[2026-02-06 11:40:01] Running Step 5b: Enhance Bar Chart with Patterns/Visuals
+============================================================
+[2026-02-06 11:40:01] [STEP] ============================================================
+[2026-02-06 11:40:01] [STEP] Step 5b: Enhance Bar Chart with Patterns/Visuals
+[2026-02-06 11:40:01] [STEP] ============================================================
+[2026-02-06 11:40:01] [INFO] ==================================================
+[2026-02-06 11:40:01] [INFO] 5.1 Enhancing Bar Chart with patterns/visuals...
+[2026-02-06 11:40:01] [INFO] Input: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3b_beautified_bar.png
+[2026-02-06 11:40:01] [INFO] Output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step5b_enhanced_bar.png
+[2026-02-06 11:40:01] [INFO] Loaded enhancement prompt from: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/bar_beautified_enhancement_prompt.txt
+[2026-02-06 11:40:01] [INFO] Using enhancement prompt (length: 1791 chars)
+[2026-02-06 11:40:02] [INFO] Nano API call - Attempt 1/5
+[2026-02-06 11:40:33] [INFO] API response saved: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/api_response_step5b_enhance_bar_attempt1_20260206_114033.json
+[2026-02-06 11:40:33] [SUCCESS] Nano API call - Succeeded on attempt 1
+[2026-02-06 11:40:33] [INFO] ==================================================
+[2026-02-06 11:40:33] [SUCCESS] Enhanced Bar Chart: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step5b_enhanced_bar.png
+[2026-02-06 11:40:33] [SUCCESS] Step 5b completed! Bar Chart image enhanced.
+[2026-02-06 11:40:33] Step 5b completed successfully!
+
+============================================================
+[2026-02-06 11:40:34] Running Step 5c: Enhance Pie Chart with Patterns/Visuals
+============================================================
+[2026-02-06 11:40:34] [STEP] ============================================================
+[2026-02-06 11:40:34] [STEP] Step 5c: Enhance Pie Chart with Patterns/Visuals
+[2026-02-06 11:40:34] [STEP] ============================================================
+[2026-02-06 11:40:34] [INFO] ==================================================
+[2026-02-06 11:40:34] [INFO] 5.1 Enhancing Pie Chart with patterns/visuals...
+[2026-02-06 11:40:34] [INFO] Input: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3c_beautified_pie.png
+[2026-02-06 11:40:34] [INFO] Output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step5c_enhanced_pie.png
+[2026-02-06 11:40:34] [ERROR] Input image not found: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3c_beautified_pie.png
+[2026-02-06 11:40:34] [ERROR] Step 5c failed! Input file not found.
+[2026-02-06 11:40:34] Step 5c failed with exit code 1
+[2026-02-06 11:40:35] WARNING: Step 5c failed, continuing with next step...
+
+============================================================
+[2026-02-06 11:40:35] Running Step 5d: Enhance Line Chart with Patterns/Visuals
+============================================================
+[2026-02-06 11:40:36] [STEP] ============================================================
+[2026-02-06 11:40:36] [STEP] Step 5d: Enhance Line Chart with Patterns/Visuals
+[2026-02-06 11:40:36] [STEP] ============================================================
+[2026-02-06 11:40:36] [INFO] ==================================================
+[2026-02-06 11:40:36] [INFO] 5.1 Enhancing Line Chart with patterns/visuals...
+[2026-02-06 11:40:36] [INFO] Input: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3d_beautified_line.png
+[2026-02-06 11:40:36] [INFO] Output: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step5d_enhanced_line.png
+[2026-02-06 11:40:36] [ERROR] Input image not found: /mnt/dolphinfs/ssd_pool/docker/user/hadoop-nlp-hl02/hadoop-aipnlp/3A/multimodal/jiayimeng02/a_my_paper/pipeline1/sample_data3/generation/step3d_beautified_line.png
+[2026-02-06 11:40:36] [ERROR] Step 5d failed! Input file not found.
+[2026-02-06 11:40:36] Step 5d failed with exit code 1
+[2026-02-06 11:40:36] WARNING: Step 5d failed, continuing with next step...
+
+============================================================
+[2026-02-06 11:40:37] Pipeline1 Summary
+============================================================
+[2026-02-06 11:40:37] Total steps: 20
+[2026-02-06 11:40:38] Failed steps: 10
+[2026-02-06 11:40:38] WARNING: Some steps failed: 1c 1d 2c 2d 3c 3d 4c 4d 5c 5d

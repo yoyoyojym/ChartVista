@@ -1,0 +1,21 @@
+Two grouped bar charts side-by-side sharing a legend at the top. 
+
+**Legend**: Metric A, Metric B, Metric C.
+
+**Left Chart Title**: 'QC Model Performance'
+**Left X-axis**: QCM1, QCM2, QCM3, QCM4
+**Left Y-axis**: Values (0-80)
+**Left Data** (approximate visual values):
+- QCM1: Metric A (~24), Metric B (~85), Metric C (~59)
+- QCM2: Metric A (~35), Metric B (~78), Metric C (~62)
+- QCM3: Metric A (~30), Metric B (~84), Metric C (~60)
+- QCM4: Metric A (~27), Metric B (~87), Metric C (~65)
+
+**Right Chart Title**: 'QCAlgorithm Performance'
+**Right X-axis**: QCA1, QCA2, QCA3, QCA4
+**Right Y-axis**: Values (0-80)
+**Right Data** (approximate visual values):
+- QCA1: Metric A (~14), Metric B (~71), Metric C (~80)
+- QCA2: Metric A (~19), Metric B (~68), Metric C (~83)
+- QCA3: Metric A (~22), Metric B (~70), Metric C (~86)
+- QCA4: Metric A (~18), Metric B (~66), Metric C (~77)

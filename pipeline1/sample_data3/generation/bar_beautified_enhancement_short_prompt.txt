@@ -1,0 +1,1 @@
+Enhance bar charts with dark mode tech theme. Use deep charcoal background, glowing cyan-to-emerald gradients for bars with glassmorphism effect. Add minimalist white icons inside bars. Style typography as bold modern sans-serif white. Make error bars bright silver. Remove heavy borders, use faint dashed gridlines. Professional, futuristic interaction design style.

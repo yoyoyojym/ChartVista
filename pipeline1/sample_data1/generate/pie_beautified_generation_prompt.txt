@@ -1,0 +1,1 @@
+Title: 'Music Genres Popularity'. Chart Type: Pie Chart. Data Segments: Classical (30.0%, label: 'Classical'), Jazz (26.7%, label: 'Jazz'), Rock (23.3%, label: 'Rock'), Pop (20.0%, label: 'Pop'). Legend: Classical (Pink), Jazz (Beige/Gold), Rock (Cyan/Turquoise), Pop (Blue).

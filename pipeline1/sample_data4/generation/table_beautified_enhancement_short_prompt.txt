@@ -1,0 +1,1 @@
+Transform tables into modern tech dashboard style. Use deep navy gradients for headers, rounded corners, soft drop shadows for rows. Add subtle background data bars behind numbers. Highlight max values in teal. Use crisp sans-serif fonts. Style: Professional corporate analytics. Preserve all data values.

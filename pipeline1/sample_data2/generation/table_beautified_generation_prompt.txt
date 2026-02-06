@@ -1,0 +1,1 @@
+Title: 'Power Efficiency by Application'. Columns: Application, Dataset, Power Efficiency (Tops/sec/W). Data Group 1: Application 'FCU', Rows: [Dataset: 'Set 1', Value: '0'], [Dataset: 'Set 2', Value: '10'], [Dataset: 'Set 3', Value: '100']. Data Group 2: Application 'BCU', Rows: [Dataset: 'Set 1', Value: '0'], [Dataset: 'Set 2', Value: '10'], [Dataset: 'Set 3', Value: '120'].

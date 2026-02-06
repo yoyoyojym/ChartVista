@@ -1,0 +1,1 @@
+Title: 'Music Genres Popularity'. Column Headers: 'Genre', 'Popularity (%)'. Data: Classical (30.0%, Pink icon), Jazz (26.7%, Beige icon), Pop (20.0%, Blue icon), Rock (23.3%, Cyan icon).
